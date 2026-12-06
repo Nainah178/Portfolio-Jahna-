@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Pierre Jahnaï Déo Glory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Éléments décoratifs pastel -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <header class="navbar">
+    <div class="logo">Jahnaï<span>.art</span></div>
+    <nav>
+      <a href="#presentation">Présentation</a>
+      <a href="#netacad">Parcours NetAcad</a>
+      <a href="#projets">Réalisations</a>
+      <a href="#capacites">Compétences</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Nom et courte présentation -->
+    <section id="presentation" class="hero container">
+      <span class="badge">Collège Catts Pressoir • Secondaire 4</span>
+      <h1>Pierre Jahnaï Déo Glory</h1>
+      <p class="subtitle">
+        Élève passionnée par l’art, le design créatif et le numérique. J’allie sensibilité artistique et rigueur informatique pour concevoir des interfaces web esthétiques, des jeux interactifs et sécuriser mon environnement numérique.
+      </p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+        <a href="#netacad" class="btn btn-secondary">Mon parcours Cisco NetAcad</a>
+      </div>
+    </section>
+
+    <!-- 2. Parcours Cisco Networking Academy (NetAcad) -->
+    <section id="netacad" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Certification & Apprentissage</span>
+        <h2>Mon Parcours Cisco NetAcad</h2>
+        <p>Cours suivi : <strong>Introduction à la Cybersécurité</strong> — 5 modules validés.</p>
+      </div>
+
+      <div class="netacad-card">
+        <div class="progress-top">
+          <span>Progression globale : <strong>100 % complété (5 / 5 modules)</strong></span>
+          <span class="status-pill">Cours validé</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 100%;"></div>
+        </div>
+
+        <div class="modules-grid">
+          <div class="module-item">
+            <span class="mod-num">01</span>
+            <div>
+              <h4>Introduction à la cybersécurité</h4>
+              <p>Compréhension du monde numérique, données personnelles et enjeux de sécurité.</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <span class="mod-num">02</span>
+            <div>
+              <h4>Attaques, concepts et techniques</h4>
+              <p>Identification des malwares, ingénierie sociale, phishing et vulnérabilités.</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <span class="mod-num">03</span>
+            <div>
+              <h4>Protéger vos données et votre vie privée</h4>
+              <p>Authentification forte, chiffrement, sécurité des appareils et réseaux Wi-Fi.</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <span class="mod-num">04</span>
+            <div>
+              <h4>Protéger l’organisation</h4>
+              <p>Pare-feu, contrôle d’accès, politiques de sécurité et défense des réseaux.</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <span class="mod-num">05</span>
+            <div>
+              <h4>Votre avenir dans la cybersécurité</h4>
+              <p>Éthique numérique, bonnes pratiques professionnelles et métiers du domaine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Notions et projets réalisés -->
+    <section id="projets" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Créations & Pratique</span>
+        <h2>Notions & Projets Réalisés</h2>
+        <p>Filtrez mes réalisations par domaine :</p>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">Tout voir</button>
+          <button class="filter-btn" data-filter="web">Jeux & Web</button>
+          <button class="filter-btn" data-filter="design">Design & 3D</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="web">
+          <div class="card-tag tag-lavender">HTML • CSS • JS</div>
+          <h3>Number-Games</h3>
+          <p>
+            Participation au développement d’un jeu interactif autour des nombres. J’ai pris en charge toute la <strong>partie CSS</strong> : mise en page, harmonie visuelle, stylisation des boutons et expérience utilisateur.
+          </p>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="card-tag tag-peach">HTML • CSS • JS</div>
+          <h3>Golden Game</h3>
+          <p>
+            Création d’un mini-jeu de tirage aléatoire de nombres. Travail sur la logique JavaScript de génération de tirages, les conditions de victoire et l’interface ludique.
+          </p>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="card-tag tag-mint">JavaScript • Logique</div>
+          <h3>Petite Calculatrice Web</h3>
+          <p>
+            Développement d’une calculatrice interactive capable d’effectuer les opérations arithmétiques de base avec gestion dynamique de l’affichage via le DOM.
+          </p>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="card-tag tag-sky">Exposcience • Web</div>
+          <h3>Formulaire de Gestion de Taxes</h3>
+          <p>
+            Conception d’un formulaire web structuré dans le cadre d’Exposcience pour faciliter la saisie et l’organisation des données d’un système de gestion fiscale.
+          </p>
+        </article>
+
+        <article class="project-card" data-category="design">
+          <div class="card-tag tag-rose">Canva • Communication</div>
+          <h3>Présentations Visuelles sur Canva</h3>
+          <p>
+            Conception de supports de présentation soignés, structurés et artistiques en combinant typographie, hiérarchie visuelle et palettes harmonieuses.
+          </p>
+        </article>
+
+        <article class="project-card" data-category="design">
+          <div class="card-tag tag-lavender">Blender • Création 3D</div>
+          <h3>Initiation à la Modélisation 3D</h3>
+          <p>
+            Exploration de l’environnement 3D sur Blender pour créer des formes et scènes visuelles, reliant ma passion pour la peinture et le design numérique.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Compétences informatiques et ce que je suis capable de faire -->
+    <section id="capacites" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Bilan des acquis</span>
+        <h2>Compétences & Ce que je sais faire</h2>
+      </div>
+
+      <div class="skills-wrapper">
+        <div class="skills-box">
+          <h3>Mes Compétences Informatiques</h3>
+          <ul class="skill-list">
+            <li><strong>Développement Front-End :</strong> Structuration en HTML5, stylisation créative en CSS3 (Flexbox, Grid, animations douces) et interactivité en JavaScript.</li>
+            <li><strong>Cybersécurité (NetAcad) :</strong> Protection des données personnelles, détection des cybermenaces et bonnes pratiques de sécurité en ligne.</li>
+            <li><strong>Design & Outils créatifs :</strong> Conception de présentations professionnelles sur Canva et bases de modélisation 3D sous Blender.</li>
+          </ul>
+        </div>
+
+        <div class="skills-box highlight-box">
+          <h3>Ce que je suis désormais capable de faire</h3>
+          <ul class="skill-list">
+            <li>Concevoir et mettre en page un site web complet, responsive et esthétique de A à Z.</li>
+            <li>Programmer des mini-jeux et outils interactifs (tirage aléatoire, calculs, validation de formulaires) en JavaScript.</li>
+            <li>Sécuriser mes comptes, mes appareils et sensibiliser mon entourage aux risques numériques.</li>
+            <li>Transformer une idée artistique ou scolaire en un projet numérique concret et bien présenté.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 — <strong>Pierre Jahnaï Déo Glory</strong> • Examen d’Informatique (Secondaire 4) — Collège Catts Pressoir</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
